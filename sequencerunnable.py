@@ -23,3 +23,5 @@ chain = prompt | model | parser
 result = chain.invoke("Machine Learning")
 print(result)
 
+
+# need to test with more complex prompts
