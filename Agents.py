@@ -109,3 +109,5 @@ while True:
     print("bot : ", result['messages'][-1].content )
 
 # todo: add weather api
+
+# todo: add news fetching tool
