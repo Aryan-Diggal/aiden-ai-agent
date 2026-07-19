@@ -113,3 +113,5 @@ while True:
 # todo: add news fetching tool
 
 # human approval middleware added
+
+# formatting and cleanup
